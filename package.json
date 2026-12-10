@@ -28,10 +28,13 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
     "@solidjs/meta": "^2.0.0",
     "@solidjs/router": "^2.0.1",
     "@solidjs/web": "^2.0.5",
     "solid-js": "^2.0.5",
+    "solid-motion": "1.0.0-alpha.8",
     "terracotta": "^2.0.1"
   },
   "workspaces": [
