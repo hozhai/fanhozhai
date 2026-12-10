@@ -1,11 +1,9 @@
-import { Title } from '@solidjs/meta';
-import { Disclosure, DisclosureButton, DisclosurePanel } from 'terracotta/disclosure';
+import { Title } from "@solidjs/meta";
 
 export default function Home() {
   return (
-    <main class="px-4 py-12">
+    <main class="px-4 py-12 bg-">
       <Title>home - fanhozhai</Title>
-      <h1>hi!</h1>
     </main>
   );
 }
