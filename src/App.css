@@ -1,1 +1,88 @@
-@import 'tailwindcss';
+@import "tailwindcss";
+
+:root {
+  --background: #f4f3ee;
+  --muted-foreground: #706762;
+  --foreground: #463f3a;
+  --border: #bcb8b1;
+  --foreground-strong: #2c2825;
+
+  --accent: #3f6b4f;
+  --accent-foreground: #f4f3ee;
+
+  --card: #ebe9e2;
+  --card-foreground: var(--foreground);
+}
+
+@theme inline {
+  --font-sans: "Atkinson Hyperlegible Next Variable", sans-serif;
+  --font-display: "Instrument Serif", serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-foreground-strong: var(--foreground-strong);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+}
+
+.marquee-wrapper {
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+  user-select: none;
+  /* Optional: subtle fade on the left and right edges */
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 5%,
+    black 95%,
+    transparent
+  );
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll var(--marquee-duration, 15s) linear infinite;
+  animation-direction: var(--marquee-direction, normal);
+}
+
+.marquee-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* Spacing between items */
+  padding-right: 2rem; /* Must match gap for seamless looping */
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Respect OS accessibility settings */
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation-play-state: paused !important;
+  }
+}
