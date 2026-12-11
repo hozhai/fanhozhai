@@ -18,7 +18,7 @@ function NavbarLink(props: NavbarLinkProps) {
 
 export default function Navbar() {
   return (
-    <nav class="lg:w-[65vw] px-4 border-border sticky mt-16">
+    <nav class="mx-auto w-full max-w-full lg:w-[clamp(56rem,65vw,72rem)] bg-canvas mt-16 sticky z-50 top-0">
       <div class="border border-border py-4">
         <ul class="list-none flex justify-evenly items-center uppercase font-display text-lg tracking-widest">
           <NavbarLink href={paths()}>home</NavbarLink>
@@ -26,6 +26,10 @@ export default function Navbar() {
           <NavbarLink href={paths.blogs()}>blogs</NavbarLink>
         </ul>
       </div>
+
+      <p class="absolute top-1 left-1 opacity-30 font-mono uppercase">
+        0 / Navbar
+      </p>
     </nav>
   );
 }
