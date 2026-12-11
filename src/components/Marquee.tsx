@@ -2,11 +2,8 @@ import { For, createSignal, onSettled, type ParentProps } from "solid-js";
 import type { JSX } from "@solidjs/web";
 
 interface MarqueeProps extends ParentProps {
-  /** Duration of one full scroll cycle in seconds */
+  class?: string;
   duration?: number;
-  /** Pause animation when hovering over the marquee */
-  pauseOnHover?: boolean;
-  /** Reverse scroll direction */
   reverse?: boolean;
 }
 
@@ -16,7 +13,7 @@ export default function Marquee(props: MarqueeProps) {
   let content!: HTMLDivElement;
 
   const trackStyle = (): JSX.CSSProperties => ({
-    "--marquee-duration": `${props.duration ?? 15}s`,
+    "--marquee-duration": `${props.duration ?? 2}s`,
     "--marquee-direction": props.reverse ? "reverse" : "normal",
     "--marquee-shift": `${-100 / copyCount()}%`,
   });
@@ -39,7 +36,7 @@ export default function Marquee(props: MarqueeProps) {
   });
 
   return (
-    <div class="marquee-wrapper" ref={wrapper}>
+    <div class={["marquee-wrapper", props.class]} ref={wrapper}>
       <div class="marquee-track" style={trackStyle()}>
         <div class="marquee-content" ref={content}>
           {props.children}

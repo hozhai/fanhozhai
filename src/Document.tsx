@@ -1,7 +1,10 @@
-import type { ParentProps } from 'solid-js';
-import { HydrationScript } from '@solidjs/web';
+import type { ParentProps } from "solid-js";
+import { HydrationScript } from "@solidjs/web";
+
 import "@fontsource/instrument-serif";
 import "@fontsource-variable/atkinson-hyperlegible-next";
+import "@fontsource/iosevka";
+import "@fontsource/long-cang";
 
 // The document shell (the index.html replacement), picked up by the
 // src/Document.* convention; it must render the full <html> and ships no
@@ -18,7 +21,7 @@ export default function Document(props: ParentProps) {
         <title>fanhozhai</title>
         <HydrationScript />
       </head>
-      <body class="text-center font-sans">{props.children}</body>
+      <body class="flex flex-col items-center">{props.children}</body>
     </html>
   );
 }

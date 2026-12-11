@@ -1,14 +1,14 @@
-import { Title } from '@solidjs/meta';
-import { Loading } from 'solid-js';
-import { paths, Router } from './router';
-import './App.css';
+import { Loading } from "solid-js";
+import { Router } from "./router";
+import "./App.css";
+import Navbar from "./components/Navbar";
 
 export default function App() {
   return (
     <Router>
       {(props) => (
         <>
-          <Title>fanhozhai</Title>
+          <Navbar />
           <Loading fallback={<main class="px-4 py-12">Loading…</main>}>
             {props.children}
           </Loading>
