@@ -4,10 +4,12 @@ import { ResponsiveImage } from "@responsive-image/solid";
 import selfie_1 from "../../assets/images/selfie_1.png?responsive";
 // @ts-ignore - the responsive-image Vite plugin handles this module type
 import selfie_2 from "../../assets/images/selfie_2.png?responsive";
+// @ts-ignore - the responsive-image Vite plugin handles this module type
+import selfie_3 from "../../assets/images/selfie_3.png?responsive";
 
 export default function AboutSection() {
   return (
-    <section class="page-section page-grid relative p-16">
+    <section class="page-section page-grid relative p-16 registration-marks">
       <h1 class="text-center pt-2 col-span-full">~ Who am I? ~</h1>
       <div class="col-span-full grid grid-cols-subgrid">
         <figure class="col-span-full lg:col-span-4 self-center h-full">
@@ -16,19 +18,28 @@ export default function AboutSection() {
               src={selfie_1}
               height={600}
               class="col-start-1 col-span-4 row-start-1
-             w-full -rotate-6 mb-32"
+             w-full -rotate-6 mb-32 px-2 pt-2 bg-white pb-5 border-border border"
             />
             <ResponsiveImage
               src={selfie_2}
               height={600}
               class="col-start-3 col-span-4 row-start-1 mt-16
-             w-full rotate-6 z-10"
+             w-full rotate-6 z-10 px-2 pt-2 bg-white pb-5 border-border border"
+            />
+            <ResponsiveImage
+              src={selfie_3}
+              height={600}
+              class="col-start-1 col-span-4 row-start-1
+             w-full -rotate-12 z-10 -mt-32 px-2 pt-2 bg-white pb-5 border-border border"
             />
           </div>
           <figcaption class="italic text-sm text-muted-foreground mt-4">
-            FIG 01 - Concert Band Performance 2025
+            <span class="font-mono">FIG 01</span> - Concert Band Performance
+            2025
             <br />
-            FIG 01 - SAAC STEM 2025
+            <span class="font-mono">FIG 02</span> - SAAC STEM 2025
+            <br />
+            <span class="font-mono">FIG 03</span> - On the plane
           </figcaption>
         </figure>
 
@@ -65,7 +76,7 @@ export default function AboutSection() {
           </p>
         </div>
       </div>
-      <p class="absolute top-1 left-1 opacity-30 font-mono uppercase">
+      <p class="absolute top-1 left-1 opacity-50 font-mono uppercase">
         2 / ABOUT
       </p>
     </section>

@@ -2,7 +2,7 @@ import Marquee from "../Marquee";
 
 export default function HeroSection() {
   return (
-    <section class="page-grid page-section items-center">
+    <section class="page-grid page-section items-center registration-marks">
       <Marquee class="col-span-full">
         <p>/</p>
       </Marquee>
@@ -31,7 +31,7 @@ export default function HeroSection() {
                     md:col-span-5 md:col-start-4
                     lg:col-span-5 lg:col-start-6 md:block flex justify-center"
         >
-          <p class="font-sans text-2xl md:text-3xl xl:text-4xl">
+          <p class="font-sans text-xl md:text-2xl xl:text-3xl">
             a future teacher-developer who wants to make a{" "}
             <span class="font-display text-5xl text-accent">change </span>
             in the world.
@@ -53,7 +53,7 @@ export default function HeroSection() {
         <p>\</p>
       </Marquee>
 
-      <p class="absolute top-1 left-1 opacity-30 font-mono uppercase">
+      <p class="absolute top-1 left-1 opacity-50 font-mono uppercase">
         1 / Hero
       </p>
     </section>

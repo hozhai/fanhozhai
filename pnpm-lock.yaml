@@ -28,13 +28,13 @@ importers:
         version: 2.1.1(blurhash@2.0.5)(solid-js@2.0.5)(thumbhash@0.1.1)
       '@responsive-image/vite-plugin':
         specifier: ^3.0.1
-        version: 3.0.1(vite@8.4.2(jiti@2.7.0))
+        version: 3.0.1(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
       '@solidjs/meta':
         specifier: ^2.0.0
         version: 2.0.0(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)
       '@solidjs/router':
         specifier: ^2.0.1
-        version: 2.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(filesystem-routing@0.5.0(vite@8.4.2(jiti@2.7.0)))(solid-js@2.0.5)
+        version: 2.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(filesystem-routing@0.5.0(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)))(solid-js@2.0.5)
       '@solidjs/web':
         specifier: ^2.0.5
         version: 2.0.5(solid-js@2.0.5)
@@ -47,7 +47,7 @@ importers:
     devDependencies:
       '@solidjs/diagnostics':
         specifier: ^2.0.5
-        version: 2.0.5(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)(vitest@5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0)))
+        version: 2.0.5(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)))
       '@solidjs/start-devtools':
         specifier: ^1.0.1
         version: 1.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)
@@ -56,19 +56,22 @@ importers:
         version: 1.0.0-rc.2(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)
       '@solidjs/vite-plugin':
         specifier: ^3.0.1
-        version: 3.0.1(@solidjs/start-devtools@1.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5))(@solidjs/web@2.0.5(solid-js@2.0.5))(@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0))))(solid-js@2.0.5)(vite@8.4.2(jiti@2.7.0))
+        version: 3.0.1(@solidjs/start-devtools@1.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5))(@solidjs/web@2.0.5(solid-js@2.0.5))(@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))))(solid-js@2.0.5)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
       '@tailwindcss/vite':
         specifier: ^4.3.5
-        version: 4.3.5(vite@8.4.2(jiti@2.7.0))
+        version: 4.3.5(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
       '@testing-library/jest-dom':
         specifier: ^7.0.1
-        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0)))
+        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)))
+      '@types/node':
+        specifier: ^26.6.12
+        version: 26.6.12
       eslint-plugin-solid:
         specifier: ~0.20.1
         version: 0.20.1
       filesystem-routing:
         specifier: 0.5.0
-        version: 0.5.0(vite@8.4.2(jiti@2.7.0))
+        version: 0.5.0(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
       jsdom:
         specifier: ^31.0.1
         version: 31.0.1
@@ -83,10 +86,10 @@ importers:
         version: 7.0.2
       vite:
         specifier: ^8.4.2
-        version: 8.4.2(jiti@2.7.0)
+        version: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0))
+        version: 5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
 
 packages:
 
@@ -971,6 +974,9 @@ packages:
   '@types/micromatch@4.0.10':
     resolution: {integrity: sha512-5jOhFDElqr4DKTrTEbnW8DZ4Hz5LRUEmyrGpCMrD/NphYv3nUnaF08xmSLx1rGGnyEs/kFnhiw6dCgcDqMr5PQ==}
 
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
+
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
     engines: {node: '>=16.20.0'}
@@ -1651,6 +1657,9 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
+
   undici@8.14.1:
     resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
@@ -2115,14 +2124,14 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.92.0':
     optional: true
 
-  '@responsive-image/build-utils@3.0.2(blurhash@2.0.5)(thumbhash@0.1.1)':
+  '@responsive-image/build-utils@3.0.2(@types/node@26.6.12)(blurhash@2.0.5)(thumbhash@0.1.1)':
     dependencies:
       '@responsive-image/core': 2.1.1(blurhash@2.0.5)(thumbhash@0.1.1)
       '@rollup/pluginutils': 5.6.0
       base-n: 3.0.0
       imagetools-core: 10.0.0
       javascript-stringify: 2.1.0
-      sharp: 0.35.6
+      sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@types/node'
       - blurhash
@@ -2144,15 +2153,15 @@ snapshots:
       - blurhash
       - thumbhash
 
-  '@responsive-image/vite-plugin@3.0.1(vite@8.4.2(jiti@2.7.0))':
+  '@responsive-image/vite-plugin@3.0.1(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))':
     dependencies:
-      '@responsive-image/build-utils': 3.0.2(blurhash@2.0.5)(thumbhash@0.1.1)
+      '@responsive-image/build-utils': 3.0.2(@types/node@26.6.12)(blurhash@2.0.5)(thumbhash@0.1.1)
       '@responsive-image/core': 2.1.1(blurhash@2.0.5)(thumbhash@0.1.1)
       blurhash: 2.0.5
       imagetools-core: 9.1.0
-      sharp: 0.35.6
+      sharp: 0.35.6(@types/node@26.6.12)
       thumbhash: 0.1.1
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
     transitivePeerDependencies:
       - '@types/node'
       - rollup
@@ -2246,25 +2255,25 @@ snapshots:
       '@solidjs/compiler-wasm32-wasi': 2.0.4
       '@solidjs/compiler-win32-x64-msvc': 2.0.4
 
-  '@solidjs/diagnostics@2.0.5(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)(vitest@5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0)))':
+  '@solidjs/diagnostics@2.0.5(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)))':
     dependencies:
       '@solidjs/signals': 2.0.5
       '@solidjs/web': 2.0.5(solid-js@2.0.5)
       solid-js: 2.0.5
     optionalDependencies:
-      vitest: 5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0))
+      vitest: 5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
 
   '@solidjs/meta@2.0.0(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)':
     dependencies:
       '@solidjs/web': 2.0.5(solid-js@2.0.5)
       solid-js: 2.0.5
 
-  '@solidjs/router@2.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(filesystem-routing@0.5.0(vite@8.4.2(jiti@2.7.0)))(solid-js@2.0.5)':
+  '@solidjs/router@2.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(filesystem-routing@0.5.0(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)))(solid-js@2.0.5)':
     dependencies:
       '@solidjs/web': 2.0.5(solid-js@2.0.5)
       solid-js: 2.0.5
     optionalDependencies:
-      filesystem-routing: 0.5.0(vite@8.4.2(jiti@2.7.0))
+      filesystem-routing: 0.5.0(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
 
   '@solidjs/signals@2.0.5': {}
 
@@ -2279,7 +2288,7 @@ snapshots:
       '@testing-library/dom': 10.4.2
       solid-js: 2.0.5
 
-  '@solidjs/vite-plugin@3.0.1(@solidjs/start-devtools@1.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5))(@solidjs/web@2.0.5(solid-js@2.0.5))(@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0))))(solid-js@2.0.5)(vite@8.4.2(jiti@2.7.0))':
+  '@solidjs/vite-plugin@3.0.1(@solidjs/start-devtools@1.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5))(@solidjs/web@2.0.5(solid-js@2.0.5))(@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))))(solid-js@2.0.5)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@solidjs/compiler': 2.0.4
@@ -2287,11 +2296,11 @@ snapshots:
       magic-string: 0.30.21
       merge-anything: 5.1.7
       solid-js: 2.0.5
-      vite: 8.4.2(jiti@2.7.0)
-      vitefu: 1.1.4(vite@8.4.2(jiti@2.7.0))
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
+      vitefu: 1.1.4(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
     optionalDependencies:
       '@solidjs/start-devtools': 1.0.1(@solidjs/web@2.0.5(solid-js@2.0.5))(solid-js@2.0.5)
-      '@testing-library/jest-dom': 7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0)))
+      '@testing-library/jest-dom': 7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)))
 
   '@solidjs/web@2.0.5(solid-js@2.0.5)':
     dependencies:
@@ -2361,12 +2370,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.2(jiti@2.7.0))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
       tailwindcss: 4.3.5
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
 
   '@testing-library/dom@10.4.2':
     dependencies:
@@ -2379,7 +2388,7 @@ snapshots:
       picocolors: 1.1.1
       pretty-format: 27.5.1
 
-  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0)))':
+  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)))':
     dependencies:
       '@adobe/css-tools': 4.5.0
       '@testing-library/dom': 10.4.2
@@ -2389,7 +2398,7 @@ snapshots:
       picocolors: 1.1.1
       redent: 3.0.0
     optionalDependencies:
-      vitest: 5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0))
+      vitest: 5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
 
   '@tybys/wasm-util@0.10.5':
     dependencies:
@@ -2412,6 +2421,10 @@ snapshots:
   '@types/micromatch@4.0.10':
     dependencies:
       '@types/braces': 3.0.5
+
+  '@types/node@26.6.12':
+    dependencies:
+      undici-types: 8.9.0
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     optional: true
@@ -2473,14 +2486,14 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitest/mocker@5.1.2(vite@8.4.2(jiti@2.7.0))':
+  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
 
   '@vitest/spy@5.1.2': {}
 
@@ -2595,7 +2608,7 @@ snapshots:
     optionalDependencies:
       picomatch: 4.0.7
 
-  filesystem-routing@0.5.0(vite@8.4.2(jiti@2.7.0)):
+  filesystem-routing@0.5.0(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)):
     dependencies:
       '@types/micromatch': 4.0.10
       fast-glob: 3.3.3
@@ -2604,7 +2617,7 @@ snapshots:
       oxc-parser: 0.139.0
       radix3: 1.1.2
     optionalDependencies:
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
 
   fill-range@7.1.1:
     dependencies:
@@ -2904,7 +2917,7 @@ snapshots:
 
   seroval@1.9.0: {}
 
-  sharp@0.35.6:
+  sharp@0.35.6(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -2935,6 +2948,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
+      '@types/node': 26.6.12
 
   solid-js@2.0.5:
     dependencies:
@@ -3023,11 +3037,13 @@ snapshots:
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
 
+  undici-types@8.9.0: {}
+
   undici@8.14.1: {}
 
   validate-html-nesting@1.2.4: {}
 
-  vite@8.4.2(jiti@2.7.0):
+  vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -3035,18 +3051,19 @@ snapshots:
       rolldown: 1.4.0
       tinyglobby: 0.2.17
     optionalDependencies:
+      '@types/node': 26.6.12
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
 
-  vitefu@1.1.4(vite@8.4.2(jiti@2.7.0)):
+  vitefu@1.1.4(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)):
     optionalDependencies:
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
 
-  vitest@5.1.2(jsdom@31.0.1)(vite@8.4.2(jiti@2.7.0)):
+  vitest@5.1.2(@types/node@26.6.12)(jsdom@31.0.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.2(jiti@2.7.0))
+      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -3057,9 +3074,10 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.5.1
       tinyglobby: 0.2.17
-      vite: 8.4.2(jiti@2.7.0)
+      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
       why-is-node-running: 3.2.1
     optionalDependencies:
+      '@types/node': 26.6.12
       jsdom: 31.0.1
     transitivePeerDependencies:
       - msw

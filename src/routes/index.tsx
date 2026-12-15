@@ -2,6 +2,7 @@ import { Title } from "@solidjs/meta";
 
 import HeroSection from "../components/sections/Hero";
 import AboutSection from "../components/sections/About";
+import RfgSection from "../components/sections/Rfg";
 
 export default function Home() {
   return (
@@ -9,15 +10,7 @@ export default function Home() {
       <Title>home - fanhozhai</Title>
       <HeroSection />
       <AboutSection />
-
-      <section class="page-section page-grid relative p-16">
-        <h1 class="col-span-full pt-2 text-center">
-          ~ Random Fact Generator ~
-        </h1>
-        <p class="absolute top-1 left-1 opacity-30 font-mono uppercase">
-          3 / RFG
-        </p>
-      </section>
+      <RfgSection />
     </main>
   );
 }
