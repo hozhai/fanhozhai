@@ -18,8 +18,8 @@ function NavbarLink(props: NavbarLinkProps) {
 
 export default function Navbar() {
   return (
-    <nav class="mx-auto w-full max-w-full lg:w-[clamp(56rem,65vw,72rem)] bg-canvas mt-16 sticky z-50 top-0 registration-marks">
-      <div class="border-2 border-border py-4">
+    <nav class="mx-auto w-full max-w-full lg:w-[clamp(56rem,65vw,72rem)] bg-canvas mt-16 sticky z-50 top-0">
+      <div class="relative border-2 border-border py-4 registration-marks-bottom registration-marks-top">
         <ul class="list-none flex justify-evenly items-center uppercase font-display text-lg tracking-widest">
           <NavbarLink href={paths()}>home</NavbarLink>
           <NavbarLink href={paths.projects()}>projects</NavbarLink>
