@@ -9,7 +9,7 @@ import selfie_3 from "../../assets/images/selfie_3.png?responsive";
 
 export default function AboutSection() {
   return (
-    <section class="page-section page-grid relative p-16 registration-marks">
+    <section class="page-section page-grid relative p-16 registration-marks-bottom">
       <h1 class="text-center pt-2 col-span-full">~ Who am I? ~</h1>
       <div class="col-span-full grid grid-cols-subgrid">
         <figure class="col-span-full lg:col-span-4 self-center h-full">
@@ -39,7 +39,7 @@ export default function AboutSection() {
             <br />
             <span class="font-mono">FIG 02</span> - SAAC STEM 2025
             <br />
-            <span class="font-mono">FIG 03</span> - On the plane
+            <span class="font-mono">FIG 03</span> - On the plane to SAAC STEM
           </figcaption>
         </figure>
 
