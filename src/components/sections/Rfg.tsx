@@ -30,7 +30,7 @@ export default function RfgSection() {
   onCleanup(() => timers.forEach(clearTimeout));
 
   return (
-    <section class="page-section page-grid relative p-16 registration-marks">
+    <section class="page-section page-grid relative p-16 registration-marks-bottom">
       <h1 class="col-span-full col-start-1 pt-2 text-center">
         ~ Random Fact Generator ~
       </h1>
