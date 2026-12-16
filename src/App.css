@@ -5,6 +5,7 @@ body {
   margin: 0;
   padding: 0;
 }
+
 :root {
   --background: #f4f3ee;
   --canvas: #ebe9e2;
@@ -212,23 +213,50 @@ body {
   }
 }
 
-@utility registration-marks {
-  &::before,
-  &::after {
+@layer utilities {
+  .registration-marks-top::before,
+  .registration-marks-bottom::after {
+    --mark-size: 16px;
+    --mark-thickness: 1px;
+    --mark-border-width: 2px;
+
     content: "";
-    @apply absolute top-0 size-4 -translate-y-1/2
-           text-muted-foreground pointer-events-none z-10;
+
+    @apply absolute pointer-events-none
+           text-muted-foreground z-10;
+
+    height: var(--mark-size);
+
+    left: calc(
+      (var(--mark-size) + var(--mark-border-width)) / -2
+    );
+
+    right: calc(
+      (var(--mark-size) + var(--mark-border-width)) / -2
+    );
+
+    --mark-center: calc(
+      (var(--mark-size) - var(--mark-thickness)) / 2
+    );
 
     background:
-      linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat,
-      linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat;
+      linear-gradient(currentColor, currentColor)
+        left center / var(--mark-size) var(--mark-thickness) no-repeat,
+      linear-gradient(currentColor, currentColor)
+        var(--mark-center) center / var(--mark-thickness) 100% no-repeat,
+      linear-gradient(currentColor, currentColor)
+        right center / var(--mark-size) var(--mark-thickness) no-repeat,
+      linear-gradient(currentColor, currentColor)
+        right var(--mark-center) center / var(--mark-thickness) 100% no-repeat;
   }
 
-  &::before {
-    @apply left-0 -translate-x-1/2;
+  .registration-marks-top::before {
+    top: calc(var(--mark-border-width) / -2);
+    @apply -translate-y-1/2;
   }
 
-  &::after {
-    @apply right-0 translate-x-1/2;
+  .registration-marks-bottom::after {
+    bottom: calc(var(--mark-border-width) / -2);
+    @apply translate-y-1/2;
   }
 }
