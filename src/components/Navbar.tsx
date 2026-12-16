@@ -9,7 +9,7 @@ interface NavbarLinkProps {
 function NavbarLink(props: NavbarLinkProps) {
   return (
     <li>
-      <a href={props.href} class="hover:italic hover:text-accent px-2 py-1">
+      <a href={props.href} class="hover:text-accent px-2 py-1">
         {props.children}
       </a>
     </li>
