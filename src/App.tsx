@@ -2,6 +2,7 @@ import { Loading } from "solid-js";
 import { Router } from "./router";
 import "./App.css";
 import Navbar from "./components/Navbar";
+import LoadingSection from "./components/sections/Loading";
 
 export default function App() {
   return (
@@ -9,9 +10,7 @@ export default function App() {
       {(props) => (
         <>
           <Navbar />
-          <Loading fallback={<main class="px-4 py-12">Loading…</main>}>
-            {props.children}
-          </Loading>
+          <Loading fallback={<LoadingSection />}>{props.children}</Loading>
         </>
       )}
     </Router>
