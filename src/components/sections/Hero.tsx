@@ -2,14 +2,14 @@ import Marquee from "../Marquee";
 
 export default function HeroSection() {
   return (
-    <section class="page-grid page-section items-center registration-marks">
+    <section class="page-grid page-section items-center registration-marks-bottom">
       <Marquee class="col-span-full">
         <p>/</p>
       </Marquee>
 
       <div class="relative isolate col-span-full grid grid-cols-subgrid items-center my-16">
         <div
-          class="col-span-full 
+          class="col-span-full
                     md:col-span-3 md:col-start-1
                     lg:col-span-3 lg:col-start-3
                     justify-self-center"
@@ -18,7 +18,7 @@ export default function HeroSection() {
             <span class="block font-sans">hello, i'm</span>
             <span
               class="block font-display text-accent text-8xl
-                     lg:text-9xl -mt-6 underline"
+                     lg:text-9xl -mt-6 underline underline-offset-8"
             >
               zhai
             </span>
