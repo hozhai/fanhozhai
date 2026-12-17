@@ -18,7 +18,7 @@ export default function RfgSection() {
   function generateFact() {
     const alternatives = facts.filter((fact) => fact !== current());
     const pool = alternatives.length > 0 ? alternatives : facts;
-    setCurrent(() => pool[Math.floor(Math.random() * pool.length)]);
+    setCurrent(() => pool[Math.floor(Math.random() * pool.length)].replace("{factsNum}", facts.length.toString()));
   }
 
   function schedule(callback: () => void, delay: number) {
